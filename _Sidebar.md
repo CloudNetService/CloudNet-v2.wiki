@@ -1,4 +1,4 @@
 * [Home](https://github.com/CloudNetService/CloudNet/wiki)
 * User Guide
-   * Get started
+   * [Get started](https://github.com/CloudNetService/CloudNet/wiki/Get-started)
    * Setup CloudNet
