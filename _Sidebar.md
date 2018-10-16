@@ -1,7 +1,7 @@
 * [Home](https://github.com/CloudNetService/CloudNet/wiki)
 * Setup 
    * [Get started](https://github.com/CloudNetService/CloudNet/wiki/Get-started)
-   * [Setup CloudNet](https://github.com/CloudNetService/CloudNet/wiki/Setup-CloudNet)
+   * [Default Setup](https://github.com/CloudNetService/CloudNet/wiki/Setup-CloudNet)
    * [Advanced Setup](https://github.com/CloudNetService/CloudNet/wiki/Advanced-Setup)
 * Servers and Proxys
    * [Server Configuration]()
