@@ -1,5 +1,9 @@
 # Requirements
-To run CloudNet on a server or computer, a performance of 2GB DDR 3 Memory and 2vCores is required. At least Java 8 is required to run the application.
+To run CloudNet on a server or computer, you need at least 
+ * 2GB DDR 3 Memory 
+ * 2vCores
+ * Java 8 
+ * GNU Screen (apt-get install screen)
 
 ### Java for Windows & Mac
 To get the latest version of Java, just go to the official site of Java. https://java.com/en/download/
