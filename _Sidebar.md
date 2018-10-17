@@ -23,7 +23,7 @@
    * [Cloud Command]()
    * [Permissions]()
 * Template
-   * [Template Backends]()
+   * [Template Backends](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends)
    * [Group-Template Configuration]()
 * Development
    * [Maven-Dependencies](https://github.com/CloudNetService/CloudNet/releases/tag/v2.1.12-20181012)
