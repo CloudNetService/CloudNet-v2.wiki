@@ -12,7 +12,7 @@ On this page we will show and explain you some advanced settings and the followi
  Under the point "proxyGroups" you can edit every proxyGroup you have ever created. 
 
 ### Proxy Configuration
- Here you can edit all settings related to the ProxyServers.
+ Here you can edit all settings related to the Bungeecords.
 
  The following list contains some points of the configuration and a short description.
  * "template" is defined [here]()
@@ -47,3 +47,17 @@ On this page we will show and explain you some advanced settings and the followi
  * "max-memory" here you can set the maxmimal memory of the Cloud 
  * "viaversion" here you can enable or disable if the Cloud should automatic download ViaVersion (true, false)
  * "maintenance-copyFileToDirectory" here you can set if a Server is in maintenance the Cloud should copy the files itself into the Template or folder
+
+### Cloud-Folders
+ The Cloud creates a lot of folders and here you can get a tiny tour trough that folders.
+
+ We begin with the Master-folders:
+  * "database" here are all players, uuids, signs, statistics and mobs saved.
+  * "groups" here you can find all ServerGroups
+  * "local" here you can find a lot of configurations like the "perms.yml" and the logs Folder
+  * "modules" here are all CloudNET modules saved
+  * "templates" here are the MasterTemplates saved
+
+ Now the Wrapper-folders:
+  * "local" here are the server and proxy templates, the cache, the logs are saved here, too (If you need help or have questions feel free to join our [DiscordServer](https://discord.gg/CPCWr7w)
+  * "temp" the Cloudservers and Proxys are started in this folder
