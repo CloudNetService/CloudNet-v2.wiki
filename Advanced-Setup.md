@@ -19,7 +19,7 @@ On this page we will show and explain you some advanced settings and the followi
  * "proxyVersion" you can set which version of BungeeCord you want to use. Available are the following ProxyVersions: "BUNGEECORD", "TRAVERTINE", "WATERFALL" and "HEXACORD".
  * "startPort" you can edit the port from which the Cloud should start the Bungeecords.
  * "memory" here you can define how much memory a proxy should have
- * "proxyConfig" you can find out more about that [here]()
+ * "proxyConfig" you can find out more about that [here](https://github.com/CloudNetService/CloudNet/wiki/ProxyConfiguration)
  * "proxyGroupMode" here you can set if the proxy is "DYNAMIC" and will be loaded out of the template or "STATIC" and will never be reset by the Cloud (DYNAMIC [recommended], STATIC)
 
 ### Master Configuration
