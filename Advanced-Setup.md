@@ -12,7 +12,7 @@ On this page we will show and explain you some advanced settings and the followi
  Under the point "proxyGroups" you can edit every proxyGroup you have ever created. 
 
 ### Proxy Configuration
- Here you can edit all settings related to the Bungeecords.
+ Here you can edit all settings related to the ProxyServers.
 
  The following list contains some points of the configuration and a short description.
  * "template" is defined [here]()
