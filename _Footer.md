@@ -1,1 +1,1 @@
-If you have any questions feel free to join our [Discord Server](https://discord.gg/CPCWr7w)
+If you have any questions feel free to join our [Discord Server](https://discord.gg/CPCWr7w) / CloudNETService #PRE 2.1.12 by Dytanic
