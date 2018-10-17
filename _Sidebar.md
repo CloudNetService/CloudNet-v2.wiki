@@ -21,7 +21,7 @@
    * [Master & Wrapper-Overview]()
    * [Permissions Command]()
    * [Cloud Command]()
-   * [Permissions]()
+   * [Permissions](https://github.com/CloudNetService/CloudNet/wiki/Permissions)
 * Template
    * [Template Backends](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends)
    * [Group-Template Configuration]()
