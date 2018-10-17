@@ -4,7 +4,7 @@
    * [Default Setup](https://github.com/CloudNetService/CloudNet/wiki/Setup-CloudNet)
    * [Advanced Setup](https://github.com/CloudNetService/CloudNet/wiki/Advanced-Setup)
 * Servers and Proxys
-   * [Server Configuration]()
+   * [Server Configuration](https://github.com/CloudNetService/CloudNet/wiki/ServerConfiguration)
    * [Proxy Configuration](https://github.com/CloudNetService/CloudNet/wiki/ProxyConfiguration)
    * [Tablist & MOTD replacements](https://github.com/CloudNetService/CloudNet/wiki/Tablist-&-MOTD-replacements)
    * [Automatic Server & Proxy start](https://github.com/CloudNetService/CloudNet/wiki/Automatic-Server-&-Proxy-start)
