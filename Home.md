@@ -5,5 +5,6 @@ CloudNet manages server and helps networks to expand through new technologies to
 
 ! NOTE: The wiki is not 100% finished and not always up to date. Please check the Version and last change date below. !
 
-Effective 17.10.2018 / CloudNETService #PRE 2.1.12 by Dytanic
 Wiki-Status » Up-to-date
+
+Effective 17.10.2018 / CloudNETService #PRE 2.1.12 by Dytanic
