@@ -5,7 +5,8 @@
    * [Advanced Setup](https://github.com/CloudNetService/CloudNet/wiki/Advanced-Setup)
 * Servers and Proxys
    * [Server Configuration]()
-   * [Proxy Configuration]()
+   * [Proxy Configuration](https://github.com/CloudNetService/CloudNet/wiki/ProxyConfiguration)
+   * [Tablist replacements]()
    * [Automatic Server & Proxy start](https://github.com/CloudNetService/CloudNet/wiki/Automatic-Server-&-Proxy-start)
 * Server Types
    * [Lobby]()
