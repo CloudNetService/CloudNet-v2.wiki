@@ -25,7 +25,7 @@
    * [Permissions](https://github.com/CloudNetService/CloudNet/wiki/Permissions)
 * Template
    * [Template Backends](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends)
-   * [Group-Template Configuration]()
+   * [Group-Template Configuration](https://github.com/CloudNetService/CloudNet/wiki/TemplateConfiguration)
 * Development
    * [Maven-Dependencies](https://github.com/CloudNetService/CloudNet/wiki/Maven-dependencies)
    * [Documentation](https://cloudnetservice.eu/cloudnet/docs/v2.1.12/)
