@@ -8,8 +8,8 @@ The downloaded **CloudNet.zip** file includes four folders and one picture.
 For the following steps we need only the **CloudNet-Master** and **CloudNet-Wrapper** folder. Upload these folders to your server or copy them to your preferred folder.
 
 ## Step 2
-In the second step run the **start.bat** or **start.sh** in the CloudNet-Master folder, on Linux you have to grant  permissions with **chown u+x start.sh**. If there are some setup-questions, please answer them correctly, else you finished the CloudNet-Master setup.
+In the second step run the **start.bat** or **start.sh** in the CloudNet-Master folder, on Linux you have to grant  permissions with **chmod u+x start.sh**. If there are some setup-questions, please answer them correctly, else you finished the CloudNet-Master setup.
 
 ## Step 3
 Before we can start with the third step you have to copy the WRAPPER_KEY.CND file from the CloudNet-Master folder to the CloudNet-Wrapper folder. <p>
-In the third step run the **start.bat** or **start.sh** in the CloudNet-Wrapper folder, on Linux you have to grant permissions with **chown u+x start.sh**. Follow the setup if the setup is completed, the Cloud starts automatically a Proxy and Spigot-Server. **The Cloud Network Environment Technology is now ready to use!**
+In the third step run the **start.bat** or **start.sh** in the CloudNet-Wrapper folder, on Linux you have to grant permissions with **chmod u+x start.sh**. Follow the setup if the setup is completed, the Cloud starts automatically a Proxy and Spigot-Server. **The Cloud Network Environment Technology is now ready to use!**
