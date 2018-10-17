@@ -8,11 +8,11 @@
    * [Proxy Configuration](https://github.com/CloudNetService/CloudNet/wiki/ProxyConfiguration)
    * [Tablist & MOTD replacements](https://github.com/CloudNetService/CloudNet/wiki/Tablist-&-MOTD-replacements)
    * [Automatic Server & Proxy start](https://github.com/CloudNetService/CloudNet/wiki/Automatic-Server-&-Proxy-start)
-* Server Types
+* Server/Proxy Types
    * [Lobby]()
    * [Static Lobby]()
-   * [Dynamic Servers]()
-   * [Static Servers]() 
+   * [Dynamic]()
+   * [Static]() 
 * Signs and Mobs
    * [Sign Configuration]()
    * [Mob Configuration]()
