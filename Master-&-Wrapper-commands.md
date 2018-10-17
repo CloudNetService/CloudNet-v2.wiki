@@ -25,3 +25,5 @@
  * "Reload"
  * "Stop"
  * "Version"
+
+You can find the permissions for these commands [here](https://github.com/CloudNetService/CloudNet/wiki/Permissions)
