@@ -15,7 +15,7 @@ On this page we will show and explain you some advanced settings and the followi
  Here you can edit all settings related to the Bungeecords.
 
  The following list contains some points of the configuration and a short description.
- * "template" is defined [here]()
+ * "template" is defined [here](https://github.com/CloudNetService/CloudNet/wiki/TemplateConfiguration)
  * "proxyVersion" you can set which version of BungeeCord you want to use. Available are the following ProxyVersions: "BUNGEECORD", "TRAVERTINE", "WATERFALL" and "HEXACORD".
  * "startPort" you can edit the port from which the Cloud should start the Bungeecords.
  * "memory" here you can define how much memory a proxy should have
