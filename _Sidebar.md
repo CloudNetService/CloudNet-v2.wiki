@@ -34,6 +34,6 @@
    * [CoreModule-Example](https://github.com/CloudNetService/CloudNet/blob/master/cloudnet-examples/src/main/java/de/dytanic/cloudnet/CloudCoreExample.java)
    * [Rest-API]()
 * Changelogs
-   * [Version 2.1.12]()
+   * [Version 2.1.12](https://github.com/CloudNetService/CloudNet/wiki/Changelog-Version-2.1.12-(12.10.2018))
 * FAQ
    * [Simple Bug fixes]()
