@@ -11,3 +11,4 @@ The following list contains some points of the proxyConfig
  * "autoSlot" when enabled the max slot size is the online count + "dynamicSlotSize"
  * "tabList" when enabled all players have this tablist (available replacements are listed [here](https://github.com/CloudNetService/CloudNet/wiki/Tablist-&-MOTD-replacements))
  * "dynamicFallback" here you can set fallbacks with permissions
+ * "proxyGroupMode" read more [here]() 
