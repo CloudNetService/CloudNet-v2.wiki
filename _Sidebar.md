@@ -33,5 +33,7 @@
    * [WebServer-Example](https://github.com/CloudNetService/CloudNet/blob/master/cloudnet-examples/src/main/java/de/dytanic/cloudnet/WebServerExample.java)
    * [CoreModule-Example](https://github.com/CloudNetService/CloudNet/blob/master/cloudnet-examples/src/main/java/de/dytanic/cloudnet/CloudCoreExample.java)
    * [Rest-API]()
+* Changelogs
+   * [Version 2.1.12]()
 * FAQ
    * [Simple Bug fixes]()
