@@ -10,7 +10,7 @@
    * [Automatic Server & Proxy start](https://github.com/CloudNetService/CloudNet/wiki/Automatic-Server-&-Proxy-start)
 * Server/Proxy Types
    * [Configuration]()
-   * [Lobby]()
+   * [Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Lobby)
    * [Static Lobby]()
    * [Dynamic]()
    * [Static]() 
