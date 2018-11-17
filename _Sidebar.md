@@ -36,5 +36,6 @@
    * [Rest-API]()
 * Changelogs
    * [Version 2.1.12](https://github.com/CloudNetService/CloudNet/wiki/Changelog-Version-2.1.12-(12.10.2018))
+   * [Version 2.1.13](https://github.com/CloudNetService/CloudNet/wiki/Changelog-Version-2.1.13-(12.11.2018))
 * FAQ
    * [Simple Bug fixes]()
