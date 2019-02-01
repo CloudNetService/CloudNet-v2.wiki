@@ -7,6 +7,7 @@ To run CloudNet on a server or computer, you need at least
 
 ### Installer
 There are serveral install scripts for Linux, recommended is the installer by GiantTree. Run the installer by using the following command:
+
 `bash <(wget --no-check-certificate -O - 'https://github.com/GiantTreeLP/CloudNet-Installer/blob/master/install.sh')`
 
 ### Java for Windows & Mac
