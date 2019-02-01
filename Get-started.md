@@ -5,6 +5,10 @@ To run CloudNet on a server or computer, you need at least
  * Java 8 
  * GNU Screen (apt-get install screen)
 
+### Installer
+There are serveral install scripts for Linux, recommended is the installer by GiantTree. Run the installer by using the following command:
+`bash <(wget --no-check-certificate -O - 'https://github.com/GiantTreeLP/CloudNet-Installer/blob/master/install.sh')`
+
 ### Java for Windows & Mac
 To get the latest version of Java, just go to the official site of Java. https://java.com/en/download/
 
