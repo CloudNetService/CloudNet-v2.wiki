@@ -11,7 +11,7 @@
 <dependency>
     <groupId>de.dytanic.cloudnet</groupId>
     <artifactId>cloudnet-api-bridge</artifactId>
-    <version>2.1.12</version>
+    <version>2.1.14.3</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -21,7 +21,7 @@
 <dependency>
     <groupId>de.dytanic.cloudnet</groupId>
     <artifactId>cloudnet-core</artifactId>
-    <version>2.1.12</version>
+    <version>2.1.14.3</version>
     <scope>provided</scope>
 </dependency>
 ```
