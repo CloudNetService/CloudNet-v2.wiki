@@ -12,4 +12,4 @@ Here are all Tablist-patterns and the replacements listed. In brackets are examp
 Here are all MOTD-patterns and the replacements listed. In brackets are examples.
 
  * "%proxy%" current pinging Proxy (Bungee-1)
- * "%version%" current CloudNET Version (2.1.12)
+ * "%version%" current CloudNET Version (The current CloudNet Version)
