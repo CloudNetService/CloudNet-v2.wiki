@@ -7,7 +7,7 @@ On this page you can get an overview over all CloudNet permissions.
  * "cloudnet.joinpower.<joinpower from group>" players with this permission can join on a serverGroup when the joinpower is higher or equals the serverGroup-joinPower. 
  * "cloudnet.signs.knockback.bypass" players with this permission bypasses the sign knockback if it is enabled
  * "cloudnet.command.cloud" players with this permission can execute the command "/cloud"
- * "cloudnet.command.cloud.<subcommand>" players with this permission can excecute a subcommand of "/cloud" (! they need the permission "cloudnet.command.cloud", too !)
+ * "cloudnet.command.cloud.\<subcommand\>" players with this permission can excecute a subcommand of "/cloud" (! they need the permission "cloudnet.command.cloud", too !)
  * "cloudnet.command.permissions" players with this permission can excecute the command "/permissions"
  * "cloudnet.command.cloudserver" players with this permission can excecute the commans "/cloudserver"
  * "cloudnet.command.resource" players with this permission can excecute the commans "/resource"
