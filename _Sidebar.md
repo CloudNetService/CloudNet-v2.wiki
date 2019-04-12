@@ -9,7 +9,7 @@
    * [Tablist & MOTD replacements](https://github.com/CloudNetService/CloudNet/wiki/Tablist-&-MOTD-replacements)
    * [Automatic Server & Proxy start](https://github.com/CloudNetService/CloudNet/wiki/Automatic-Server-&-Proxy-start)
 * Server/Proxy Types
-   * [Configuration]()
+   * [Configuration](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Configuration)
    * [Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Lobby)
    * [Static Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Static-Lobby)
    * [Dynamic](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Dynamic)
