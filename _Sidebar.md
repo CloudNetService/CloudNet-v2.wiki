@@ -13,7 +13,7 @@
    * [Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Lobby)
    * [Static Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Static-Lobby)
    * [Dynamic](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Dynamic)
-   * [Static]() 
+   * [Static](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Static) 
 * Signs and Mobs
    * [Sign Configuration]()
    * [Mob Configuration]()
