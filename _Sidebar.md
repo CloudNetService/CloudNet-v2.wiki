@@ -11,7 +11,7 @@
 * Server/Proxy Types
    * [Configuration]()
    * [Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Lobby)
-   * [Static Lobby]()
+   * [Static Lobby](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Static-Lobby)
    * [Dynamic]()
    * [Static]() 
 * Signs and Mobs
