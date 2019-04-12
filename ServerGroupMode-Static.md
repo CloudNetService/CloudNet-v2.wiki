@@ -4,4 +4,4 @@ The ServerGroupMode Static will be deployed to the template after stopping the s
 
 If you have for example a citybuild group it's much better to save the changes directly and not copying it every time yourself.
 
-[Here]() is explained how to configure the GroupMode.
+[Here](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Configuration) is explained how to configure the GroupMode.
