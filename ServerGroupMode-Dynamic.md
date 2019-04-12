@@ -4,4 +4,4 @@ The ServerGroupMode Dynamic is dynamic (the name is self-explaining) an will aut
 
 This ServerGroupMode is especially for GameServer with templates. If you have a server like CityBuild you should use [Static](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Static).
 
-[Here]() is explained how to configure the GroupMode.
+[Here](https://github.com/CloudNetService/CloudNet/wiki/ServerGroupMode-Configuration) is explained how to configure the GroupMode.
