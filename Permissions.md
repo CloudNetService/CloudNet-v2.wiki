@@ -37,6 +37,7 @@ On this page you can get an overview over all CloudNet permissions.
  * "cloudnet.command.cloud.commandproxy" players with this permission can excecute a command on a specific Proxy
  * "cloudnet.command.cloud.commandserver" players with this permission can excecute a command on a specific Server
  * "cloudnet.command.cloud.useless-stopgroup" players with this permission can stop all unused Servers
+ * "cloudnet.command.cloud.debug" players with this permission can toggle the debug mode on the proxy
 
 ### CloudNet-Core permissions
  * "cloudnet.command.clear" users with this permission can clear the Core-Console
