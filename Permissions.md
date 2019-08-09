@@ -11,7 +11,7 @@ On this page you can get an overview over all CloudNet permissions.
  * "cloudnet.command.permissions" players with this permission can excecute the command "/permissions"
  * "cloudnet.command.cloudserver" players with this permission can excecute the commans "/cloudserver"
  * "cloudnet.command.resource" players with this permission can excecute the commans "/resource"
- * "cloudnet.chat.color" players with this permission can use "&<code>" to write colored messages in the chat (the chat plugin needs to be installed)
+ * "cloudnet.chat.color" players with this permission can use "&code" to write colored messages in the chat (the chat plugin needs to be installed)
 
 ### Sub-Permissions of command "/cloud"
  The player needs the permission "cloudnet.command.cloud", too!
