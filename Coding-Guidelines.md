@@ -9,7 +9,7 @@ Use your IDE's formatter liberally and regularly. A code style file for IntelliJ
 
 ### Do's and Don'ts
 
-| Category                | Importance | What                                                                                                                                                                       |
-| ----------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Modern Language Feature | High       | Use lambdas instead of anonymous classes. This improves readability and maintainability                                                                                    |
-| Modern Language Feature | High       | Use functional built-in types for lambdas and functional expressions instead of custom counterparts. There are numerous classes that have direct built-in variants in Java |
+| Category                | Importance | What                                                                                                                                                                       | Example                                            |
+| ----------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| Modern Language Feature | High       | Use lambdas instead of anonymous classes. This improves readability and maintainability                                                                                    | Use `() -> {}` instead of `new Runnable() { ... }` |
+| Modern Language Feature | High       | Use functional built-in types for lambdas and functional expressions instead of custom counterparts. There are numerous classes that have direct built-in variants in Java | Use `Consumer<T>` instead of `Runnabled<T>`        |
