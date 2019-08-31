@@ -10,7 +10,13 @@ Use your IDE's formatter liberally and regularly. A code style file for IntelliJ
 
 ### Do's and Don'ts
 
-| Category                | Importance | What                                                                                                                                                                       | Example                                            |
-| ----------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| Modern Language Feature | High       | Use lambdas instead of anonymous classes. This improves readability and maintainability                                                                                    | Use `() -> {}` instead of `new Runnable() { ... }` |
-| Modern Language Feature | High       | Use functional built-in types for lambdas and functional expressions instead of custom counterparts. There are numerous classes that have direct built-in variants in Java | Use `Consumer<T>` instead of `Runnabled<T>`        |
+Meaning of *Importance* categorization:
+
+- **Must**: This guideline has to be adhered to in any new and changed code. No merge is allowed to be accepted with violations to these guidelines.
+- **Should**: You are encouraged to adhere to these guidelines. If you don't adhere to the guidelines, add a comment why this is the case. No merge is allowed to be accepted with violations to these guidelines unless they are accompanied by a valid comment.
+
+| Category                | Importance | What                                                                                                                                                                             | Example                                                                        |
+| ----------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Modern Language Feature | Must       | Use lambdas instead of anonymous classes. This improves readability and maintainability                                                                                          | Use `() -> {}` instead of `new Runnable() { ... }`                             |
+| Modern Language Feature | Should     | Use functional built-in types for lambdas and functional expressions instead of custom counterparts. There are numerous classes that have direct built-in variants in Java       | Use `Consumer<T>` instead of `Runnabled<T>`                                    |
+| Resource Leak           | Must       | Use `try-with-resources` when using implementations of `AutoClosable`. This prevents resource leaks and ensures that all resources are returned to the operating system cleanly. | `try(BufferedReader reader = new BufferedReader(new FileReader(path))){ ... }` |
