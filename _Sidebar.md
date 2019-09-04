@@ -37,7 +37,3 @@
 * Contributing
    * [Coding Guidelines](https://github.com/CloudNetService/CloudNet/wiki/Coding-Guidelines)
    * [Code of Conduct](https://github.com/CloudNetService/CloudNet/blob/master/CODE_OF_CONDUCT.md)
-* Changelogs
-   * [Version 2.1.14.3](https://github.com/CloudNetService/CloudNet/wiki/Version-2.1.14.3-(20.01.2019))
-* FAQ
-   * [Simple Bug fixes]()
