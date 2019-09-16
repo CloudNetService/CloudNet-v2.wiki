@@ -5,4 +5,4 @@ CloudNet manages server and helps networks to expand through new technologies to
 
 Wiki-Status » Up-to-date
 
-Effective 01.02.2019 / CloudNETService #RELEASE 2.1.16.1 by Dytanic
+Effective 16.09.2019 / CloudNETService #RELEASE 2.1.16.1 by Dytanic and all [Contributors](https://github.com/CloudNetService/CloudNet/graphs/contributors)
