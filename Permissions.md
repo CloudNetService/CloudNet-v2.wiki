@@ -5,7 +5,7 @@ On this page you can get an overview over all CloudNet permissions.
  * "cloudnet.fulljoin" players with this permission can join every full server/proxy
  * "cloudnet.maintenance" players with this permission can join on proxys which are in maintenance
  * "cloudnet.group.maintenance" players with this permission can join on servers which are in maintenance
- * "cloudnet.joinpower.<joinpower from group>" players with this permission can join on a serverGroup when the joinpower is higher or equals the serverGroup-joinPower. 
+ * "cloudnet.joinpower.joinpower from group" players with this permission can join on a serverGroup when the joinpower is equal to the serverGroup-joinPower. 
  * "cloudnet.signs.knockback.bypass" players with this permission bypasses the sign knockback if it is enabled
  * "cloudnet.command.cloud" players with this permission can execute the command "/cloud"
  * "cloudnet.command.cloud.\<subcommand\>" players with this permission can excecute a subcommand of "/cloud" (! they need the permission "cloudnet.command.cloud", too !)
