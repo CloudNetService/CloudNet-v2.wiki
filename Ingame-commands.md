@@ -1,11 +1,19 @@
-### Proxied
- * "/permissions", "/cperms", "/perms"
- * "/cloud"
- * "/hub", "/lobby", "/l", "/game"
- * "/ip"
+- [Proxied commands](#proxied-commands)
+- [Bukkit](#bukkit)
+
+### Proxied commands
+
+| Command        | Aliases                 | Permission                     | Description                                                       |
+| -------------- | ----------------------- | ------------------------------ | ----------------------------------------------------------------- |
+| `/permissions` | `/cperms`, `/perms`     | `cloudnet.command.permissions` | Manages permissions, permission groups and related configuration. |
+| `/cloud`       |                         | `cloudnet.command.cloud`       | Controls various parts of the CloudNet Network.                   |
+| `/hub`         | `/lobby`, `/l`, `/game` |                                | Teleports the player to their fallback server.                    |
+| `/ip`          |                         | `bungeecord.command.ip`        | Gives you the IP address of the given player.                     |
 
 ### Bukkit
- * "/cloudserver", "/cs"
- * "/resource"
+| Command        | Aliases | Permission                     | Description                                                    |
+| -------------- | ------- | ------------------------------ | -------------------------------------------------------------- |
+| `/cloudserver` | `/cs`   | `cloudnet.command.cloudserver` | Handles all aspects of cloud server management.                |
+| `/resource`    |         | `cloudnet.command.resource`    | Prints performance and resource data about the current server. |
 
-You can find the permissions for these commands [here](https://github.com/CloudNetService/CloudNet/wiki/Permissions)
+You can find additional permissions for CloudNet [here](https://github.com/CloudNetService/CloudNet/wiki/Permissions)
