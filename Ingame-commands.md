@@ -1,5 +1,5 @@
 - [Proxied commands](#proxied-commands)
-- [Bukkit](#bukkit)
+- [Bukkit commands](#bukkit-commands)
 
 ### Proxied commands
 
@@ -10,7 +10,7 @@
 | `/hub`         | `/lobby`, `/l`, `/game` |                                | Teleports the player to their fallback server.                    |
 | `/ip`          |                         | `bungeecord.command.ip`        | Gives you the IP address of the given player.                     |
 
-### Bukkit
+### Bukkit commands
 | Command        | Aliases | Permission                     | Description                                                    |
 | -------------- | ------- | ------------------------------ | -------------------------------------------------------------- |
 | `/cloudserver` | `/cs`   | `cloudnet.command.cloudserver` | Handles all aspects of cloud server management.                |
