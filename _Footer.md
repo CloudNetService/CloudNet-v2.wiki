@@ -1,1 +1,1 @@
-If you have any questions feel free to join our [Discord Server](https://discord.gg/CPCWr7w) / CloudNETService #RELEASE 2.1.16.1 by CloudNetService
+If you have any questions feel free to join our [Discord Server](https://discord.gg/CPCWr7w) / CloudNETService #RELEASE 2.1.17 by CloudNetService
