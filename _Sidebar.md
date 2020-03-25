@@ -29,7 +29,7 @@
    * [Group-Template Configuration](https://github.com/CloudNetService/CloudNet/wiki/TemplateConfiguration)
 * Development
    * [Maven-Dependencies](https://github.com/CloudNetService/CloudNet/wiki/Maven-dependencies)
-   * [Documentation](https://cloudnetservice.eu/cloudnet/docs/v2.1.15/)
+   * [Documentation](https://cloudnetservice.eu/cloudnet/docs/v2.1.17/)
    * [Examples](https://github.com/CloudNetService/CloudNet/tree/master/cloudnet-examples/src/main/java/de/dytanic/cloudnet)
    * [WebServer-Example](https://github.com/CloudNetService/CloudNet/blob/master/cloudnet-examples/src/main/java/de/dytanic/cloudnet/WebServerExample.java)
    * [CoreModule-Example](https://github.com/CloudNetService/CloudNet/blob/master/cloudnet-examples/src/main/java/de/dytanic/cloudnet/CloudCoreExample.java)
