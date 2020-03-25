@@ -11,7 +11,7 @@ Use this repository for developing current and stable plugins for the stable ver
 </repositories>
 ```
 
-### Plugins
+### Plugin dependency 
 ```xml
 <dependency>
     <groupId>de.dytanic.cloudnet</groupId>
@@ -21,7 +21,7 @@ Use this repository for developing current and stable plugins for the stable ver
 </dependency>
 ```
 
-### Modules
+### Module dependency
 ```xml
 <dependency>
     <groupId>de.dytanic.cloudnet</groupId>
