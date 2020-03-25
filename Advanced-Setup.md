@@ -95,7 +95,7 @@ We begin with the Master-folders:
 
 Now the Wrapper-folders:
 
-| Path    | Description                                                                                                                  |
-| ------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| `local` | Contains a lot of files and directories for caching, software builders, logs, static servers and CloudNet-Wrapper templates. |
-| `temp`  | This directory only exists while the CloudNet-Wrapper is running. It contains the currently running dynamic services.        |
+| Path    | Description                                                                                                                                                             |
+| ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `local` | Contains a lot of files and directories for caching, software builders, logs, static servers, server list icon, default server software and CloudNet-Wrapper templates. |
+| `temp`  | This directory only exists while the CloudNet-Wrapper is running. It contains the currently running dynamic services.                                                   |
