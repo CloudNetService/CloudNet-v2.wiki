@@ -1,63 +1,101 @@
 # Advanced Installation
+
 On this page we will show and explain you some advanced settings and the following Configurations of the CloudSystem.
 
-### Configurations
- * Services.json ([Here](https://hastebin.com/vuzehowiri.json) you can see an example configuration)
- * Master & Wrapper config.yml
+## Configuration files
 
-### Services.json
- In the services.json file are the most configurations of the CloudSystem. 
+CloudNet has multiple configuration files that control its behaviour and functionality.  
+This page covers the following files:
 
- Under the point "Wrapper" you can change the name ("id"), the IP-Address and the user.
- Under the point "proxyGroups" you can edit every proxyGroup you have ever created. 
+* `services.json`
+* CloudNet-Master's & CloudNet-Wrapper's `config.yml`
 
-### Proxy Configuration
- Here you can edit all settings related to the Bungeecords.
+### `services.json`
 
- The following list contains some points of the configuration and a short description.
- * "template" is defined [here](https://github.com/CloudNetService/CloudNet/wiki/TemplateConfiguration)
- * "proxyVersion" you can set which version of BungeeCord you want to use. Available are the following ProxyVersions: "BUNGEECORD", "TRAVERTINE", "WATERFALL" and "HEXACORD".
- * "startPort" you can edit the port from which the Cloud should start the Bungeecords.
- * "memory" here you can define how much memory a proxy should have
- * "proxyConfig" you can find out more about that [here](https://github.com/CloudNetService/CloudNet/wiki/ProxyConfiguration)
- * "proxyGroupMode" here you can set if the proxy is "DYNAMIC" and will be loaded out of the template or "STATIC" and will never be reset by the Cloud (DYNAMIC [recommended], STATIC)
+Most configurations for CloudNet are done in the `services.json` file.
+
+In the `wrapper` object you can change the name (`id`), the IP address and the user of the wrapper.
+In the `proxyGroups` object you can edit your proxy groups.
+
+#### Proxy Configuration
+
+The proxy configuration is part of the `proxyGroups` object inside the `services.json` file.
+Here you can edit all settings related to the proxy servers.
+
+The `proxyGroups` setting itself is a list of objects, each representing one proxy group.  
+For each proxy group you can configure the behaviour and properties.
+
+The following table contains an overview of the configurable properties of each proxy group.
+
+| Name             | Description                                                                                                                                                                                                    |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`           | The unique name for the proxy group. This name has to be unique!                                                                                                                                               |
+| `wrapper`        | A list of wrapper ids that this proxy group is allowed to be run on.                                                                                                                                           |
+| `template`       | The singular template of this proxy group. It is explained [here](https://github.com/CloudNetService/CloudNet/wiki/TemplateConfiguration).                                                                     |
+| `proxyVersion`   | The type of proxy software you want to run. Set this according to your proxy software, available configurations: `BUNGEECORD`, `TRAVERTINE`, `WATERFALL`, `HEXACORD`                                           |
+| `startPort`      | The TCP port the proxy should begin running from. Additional proxies of the same proxy group will get increased port numbers.                                                                                  |
+| `startup`        | The amount of proxies to keep running at any given time.                                                                                                                                                       |
+| `memory`         | The amount of memory to allocate for the proxy process in megabytes.                                                                                                                                           |
+| `proxyConfig`    | Advanced proxy configuration which can be toggled on when wanted. Handles the appearance of the proxy to players. It is explained [here](https://github.com/CloudNetService/CloudNet/wiki/ProxyConfiguration). |
+| `proxyGroupMode` | The group mode of the proxy group. Set to `DYNAMIC` (recommended) to load the proxy from a template or `STATIC` to reuse the same data across restarts.                                                        |
+| `settings`       | An object that can be used to configure plugins that utilize the CloudNet API. Empty by default.                                                                                                               |
 
 ### Master Configuration
- In the "config.yml" inside of your CloudNet-Master folder you can set some settings related to the CloudSystem.
- You can find an example configuration [here](https://hastebin.com/idecapubeq.sql)
 
- The following list contains some points of the configuration and a short description.
- * "auto-update" here you can set if the CloudSystem should update itself (true, false)
- * "server-name-splitter" here you can set the splitter of the servername and serverid for example "-" » "Lobby-1"
- * "cloudGameServer-wrapperList" here are all available Wrappers listed
- * "hostaddress" here is the Master-IP set, never set this to "127.0.0.1"
- * "webservice" here you can set where the Cloud should bind the WebService (! You have to Change the port in the Wrapper Configuration, too !)
- * "cloudnet-statistics" here you can enable or disable the CloudStatistics (true, false)
+In the `config.yml` inside of your CloudNet-Master directory you can configure settings related to the CloudNet Master instance.
+
+The following table contains the properties of the configuration and a short description:
+
+| Name                          | Description                                                                                                                                                                           |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `auto-update`                 | Configures whether the master checks for updates when started and updates itself for the next start. Possible values: `true`, `false`.                                                |
+| `server-name-splitter`        | This is the splitter for the server names and IDs, for example `"-"` leads to `Lobby-1`                                                                                               |
+| `notify-service`              | This controls whether the notification service is enabled, notifying players (usually admins) about servers that are starting or have been stopped. Possible values: `true`, `false`. |
+| `disabled-modules`            | A list of module names that are disabled. The master will not load these modules.                                                                                                     |
+| `haste.server`                | A list containing [hastebin](https://github.com/seejohnrun/haste-server) compatible servers that are used when uploading logs for support.                                            |
+| `server.hostaddress`          | The local IP address/hostname the master should listen on for wrapper, proxy and server connections.                                                                                  |
+| `server.ports`                | A list of ports the master should listen on for connections from wrappers, proxies and servers. In certain cases, multiple listening ports are needed.                                |
+| `cloudnet-statistics.enabled` | Controls whether CloudNet collects anonymized statistics about itself (currently unused, CloudNet does not collect statistics).                                                       |
+| `cloudnet-statistics.uuid`    | The unique ID of this CloudNet installation. Used in conjunction with anonymized statistics. Possible values: `true`, `false`                                                         |
 
 ### Wrapper Configuration
- In the "config.yml" inside of your CloudNet-Wrapper folder you can set some settings related to the Cloud-Wrapper.
- You can find an example configuration [here](https://hastebin.com/arujuqilux.css)
 
- The following list contains some points of the configuration and a short description.
- * "cloudnet-host" here you have to set the Cloud-Master IP (never set this to 127.0.0.1)
- * "cloudnet-port" here you can edit the Cloud-Master Netty-port if you changed this in the Master Configuration
- * "cloudnet-web" here you can edit the Webservice port of the CloudMaster
- * "wrapperId" here you can change the name of the Wrapper
- * "proxy-config-host" here you can set where the Cloud should bind the proxy-Servers
- * "max-memory" here you can set the maxmimal memory of the Cloud 
- * "viaversion" here you can enable or disable if the Cloud should automatic download ViaVersion (true, false)
- * "maintenance-copyFileToDirectory" here you can set if a Server is in maintenance the Cloud should copy the files itself into the Template or folder
+In the `config.yml` inside of your CloudNet-Wrapper directory you can find settings related to the CloudNet-Wrapper.
 
-### Cloud-Folders
- The Cloud creates a lot of folders and here you can get a tiny tour trough that folders.
+The following table contains the properties of the configuration and a short description.
 
- We begin with the Master-folders:
-  * "database" here are all players, uuids, signs, statistics and mobs saved.
-  * "groups" here you can find all ServerGroups
-  * "local" here you can find a lot of configurations like the "perms.yml" and the logs Folder
-  * "modules" here are all CloudNET modules saved
-  * "templates" here are the MasterTemplates saved
+| Name                                      | Description                                                                                                                                                                                                                |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `connection.cloudnet-host`                | This property refers to the hostname or IP address of the CloudNet-Master. Refer to the table above.                                                                                                                       |
+| `connection.cloudnet-port`                | This property refers to the server ports of the CloudNet-Master. Refer tot he table above.                                                                                                                                 |
+| `general.wrapperId`                       | A unique name and ID for the wrapper. Used in conjunction with authentication to only allow authenticated wrappers to connect to the master.                                                                               |
+| `general.internalIp`                      | The IP address of the wrapper used by the wrapper, proxies and servers to connect to the CloudNet-Master.                                                                                                                  |
+| `general.proxy-config-host`               | The IP address that proxy servers on this wrapper will use to listen for incoming connections.                                                                                                                             |
+| `general.max-memory`                      | The amount of memory in megabytes being configured for use by running services. Make sure that this amount is reasonably chosen and does not exceed your installed system memory.                                          |
+| `general.startPort`                       | The lowest TCP port used by this wrapper. The CloudNet-Wrapper will use randomly increasing port numbers for game servers.                                                                                                 |
+| `general.auto-update`                     | Configures whether the wrapper checks for updates when started and updates itself for the next start. Possible values: `true`, `false`.                                                                                    |
+| `general.saving-records`                  | Configures whether log files should be copied to the `records` directory after a service has been stopped or died. Possible values: `true`, `false`.                                                                       |
+| `general.maintenance-copyFileToDirectory` | Configures whether the state of non-static game servers in maintenance mode should be copied into their respective templates upon shutdown. Use as a maintenance option. Possible values: `true`, `false`.                 |
+| `general.processQueueSize`                | The amount of services being launched at the same time. Once a service has been fully started, a new one is allowed to start. This can be used to limit the resource consumption of the CloudNet-Wrapper when starting up. |
+| `general.percentOfCPUForANewServer`       | Limits the start of new servers once the total system CPU usage is higher than configured.                                                                                                                                 |
+| `general.percentOfCPUForANewProxy`        | Limits the start of new proxies once the total system CPU usage is higher than configured.                                                                                                                                 |
 
- Now the Wrapper-folders:
-  * "local" here are the server and proxy templates, the cache, the logs are saved here, too (If you need help or have questions feel free to join our [DiscordServer](https://discord.gg/CPCWr7w)
-  * "temp" the Cloudservers and Proxys are started in this folder
+### CloudNet directories
+
+The Cloud creates a few directories so here is a tour through them.
+
+We begin with the Master-folders:
+
+| Path       | Description                                                                                                          |
+| ---------- | -------------------------------------------------------------------------------------------------------------------- |
+| `database` | Holds all files making up the database of CloudNet.                                                                  |
+| `groups`   | Stores all server group configurations.                                                                              |
+| `modules`  | The directory where all CloudNet-Master modules are loaded from.                                                     |
+| `local`    | Contains a lot of files and directories for caching, sign layouts, permissions, logs, CloudNet-Master templates etc. |
+
+Now the Wrapper-folders:
+
+| Path    | Description                                                                                                                  |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `local` | Contains a lot of files and directories for caching, software builders, logs, static servers and CloudNet-Wrapper templates. |
+| `temp`  | This directory only exists while the CloudNet-Wrapper is running. It contains the currently running dynamic services.        |
