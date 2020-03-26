@@ -1,12 +1,15 @@
-### TemplateConfiguration
-Here we will explain you, how to configure the Template and use the correct [Backends](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends). (Example configuration [here](https://hastebin.com/pigufubenu.coffeescript))
+# Template configuration
 
-Template
- * "name" here you can set the name of the template
- * "backend" [Backends](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends)
- * "url" only when you use [Backend](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends) "URL"
+This section explains how to configure templates and use the [backends](https://github.com/CloudNetService/CloudNet/wiki/Template-Backends).
 
-### BackendConfiguration
- * "LOCAL": default - the template is stored in the templates folder of the Wrapper. You have to copy every change to this folder
- * "Master": you have to save the templates in "CloudNet-Master\local\templates" as ".zip" file. Make sure, that the name of the template is the same as the given template name
- * "URL": you can save the ".zip" file wherever you want in the Internet. You have to set the "url" like that `"url": "https://cloudnetservice.eu/templates/Lobby-default.zip",`
+## Template
+
+The following table contains all configurable properties of a template and a description for each property:
+
+| Name                   | Description                                                                                                                                                                                                                                           |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`                 | The unique name of the template. This name has to be unique among all templates of a group. Do not use `globaltemplate` as this one is used specifically as a base for all other templates!                                                           |
+| `backend`              | The backend to load the template's data from and store the data to. Learn more about the available backends and their meaning [here](https://github.com/CloudNetService/CloudNet/wiki/Template-Backend).                                              |
+| `url`                  | The URL to load the template from when using the `URL` backend.                                                                                                                                                                                       |
+| `processPreParameters` | A list of parameters that are put in front of the `-jar` argument to Java when launching the respective software. Useful for debugging plugins.                                                                                                       |
+| `installablePlugins`   | A list of plugins that are automatically installed on this service without their files being put into the template directory. Learn more about the objects in this list [here](https://github.com/CloudNetService/CloudNet/wiki/Installable-Plugins). |
