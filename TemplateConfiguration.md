@@ -13,3 +13,5 @@ The following table contains all configurable properties of a template and a des
 | `url`                  | The URL to load the template from when using the `URL` backend.                                                                                                                                                                                       |
 | `processPreParameters` | A list of parameters that are put in front of the `-jar` argument to Java when launching the respective software. Useful for debugging plugins.                                                                                                       |
 | `installablePlugins`   | A list of plugins that are automatically installed on this service without their files being put into the template directory. Learn more about the objects in this list [here](https://github.com/CloudNetService/CloudNet/wiki/Installable-Plugins). |
+
+For proxies, the parameter `name` is not used as proxies can only have a singular template.
