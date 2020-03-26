@@ -89,7 +89,7 @@ We begin with the Master-folders:
 | Path       | Description                                                                                                          |
 | ---------- | -------------------------------------------------------------------------------------------------------------------- |
 | `database` | Holds all files making up the database of CloudNet.                                                                  |
-| `groups`   | Stores all server group configurations.                                                                              |
+| `groups`   | Stores all [server group configurations](https://github.com/CloudNetService/CloudNet/wiki/ServerConfiguration).      |
 | `modules`  | The directory where all CloudNet-Master modules are loaded from.                                                     |
 | `local`    | Contains a lot of files and directories for caching, sign layouts, permissions, logs, CloudNet-Master templates etc. |
 
