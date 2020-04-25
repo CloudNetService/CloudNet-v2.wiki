@@ -67,6 +67,8 @@ On this page you can get an overview over all CloudNet permissions.
 |cloudnet.command.version|users with this permission can show the CloudVersion|
 
 ### CloudNet-Wrapper permissions
+|Permission|Description|
+|----------|-----------|
 |cloudnet.command.clear|users with this permission can clear the Core-Console|
 |cloudnet.command.clearcache|users with this permission can clear the process Cache|
 |cloudnet.command.help|users with this permission can show the help|
