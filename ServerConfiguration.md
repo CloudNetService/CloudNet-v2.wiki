@@ -37,4 +37,4 @@ The priority service is a feature built into CloudNet that enables administrator
 Depending on the amount of players, CloudNet will automatically launch additional servers of a given server group to handle more players.
 
 The settings in `priorityService.global` control this behaviour based on the amount of players on the entire CloudNet network regardless of the actual server they are on. This enables you to scale often used servers like lobby servers and hubs to keep scaled to the amount of current players.  
-The settings in `priorityService.group` only take into account the players currently playing on the specific server group. This enables you to scale a server group on the current demand for server instances of that server group. This configuration is very useful for game servers.
+The settings in `priorityService.group` only takes into account the players currently playing on the specific server group. This enables you to scale a server group on the current demand for server instances of that server group. This configuration is very useful for game servers.
